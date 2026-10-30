@@ -11,7 +11,7 @@ const projects = [
       'Production website for a real wedding and decoration client, with responsive layouts, animations and complete technical SEO (JSON-LD, sitemap, Google Search Console).',
     differentiator: 'Real client project with production SEO — not a tutorial clone.',
     tech: ['React.js', 'Vite', 'Tailwind CSS', 'Framer Motion', 'JSON-LD', 'SEO'],
-    liveUrl: 'https://skumar-decor.vercel.app',
+    liveUrl: 'https://www.skumarevent.in/',
   },
   {
     title: 'HomeBudget',
