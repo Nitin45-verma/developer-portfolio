@@ -61,6 +61,8 @@ export default function Hero() {
             >
               Full Stack Web Developer{' '}
               <span className="text-accent">(MERN Stack)</span>
+              <span className="text-text-muted"> | </span>
+              Software Engineer
             </motion.p>
 
             {/* Tagline — natural keyword inclusion */}
@@ -68,9 +70,10 @@ export default function Hero() {
               variants={itemVariants}
               className="text-text-muted text-sm sm:text-base max-w-lg mb-10 leading-relaxed"
             >
-              React.js developer based in Jaipur, building production-ready web
-              applications with clean architecture, scalable Node.js &amp; Express
-              APIs, and AI-assisted development workflows.
+              Full Stack developer based in Jaipur with 1 year of hands-on MERN
+              experience, shipping production-ready web applications with
+              React.js, scalable Node.js &amp; Express APIs, MongoDB, and AWS
+              deployment.
             </motion.p>
 
             {/* CTA Buttons */}

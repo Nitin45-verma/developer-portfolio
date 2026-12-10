@@ -7,27 +7,40 @@ const projects = [
   {
     title: 'S Kumar Decor',
     tagline: 'Business Web Platform',
+    badge: 'Live Project',
     description:
-      'Production website for a real wedding and decoration client, with responsive layouts, animations and complete technical SEO (JSON-LD, sitemap, Google Search Console).',
-    differentiator: 'Real client project with production SEO — not a tutorial clone.',
-    tech: ['React.js', 'Vite', 'Tailwind CSS', 'Framer Motion', 'JSON-LD', 'SEO'],
+      'Independently designed, developed, and deployed a production-grade business website from scratch for a real, paying wedding and decoration client — featuring responsive Tailwind CSS layouts, Framer Motion animations, and complete technical SEO (JSON-LD schema, XML sitemap, and Google Search Console indexing) improving search visibility and Core Web Vitals.',
+    differentiator: 'Real paying client project shipped end-to-end with production technical SEO.',
+    tech: ['React.js', 'Vite', 'Tailwind CSS', 'Framer Motion', 'JSON-LD', 'Technical SEO'],
     liveUrl: 'https://www.skumarevent.in/',
+  },
+  {
+    title: 'Kushank Tour & Travel',
+    tagline: 'Travel Services Website',
+    badge: 'Client Project',
+    description:
+      'Designed, developed, and deployed a responsive website for a real client’s private driver service in Jaipur (airport transfers, corporate trips, sightseeing, outstation) with direct WhatsApp and phone booking, on-page SEO (titles, meta descriptions, Open Graph tags, indexing directives), and Google Business Profile & website verification setup.',
+    differentiator: 'Live client project with direct WhatsApp/phone booking and local SEO targeting.',
+    tech: ['Responsive Web Design', 'Technical SEO', 'Open Graph', 'Google Business Profile', 'Vercel'],
+    liveUrl: 'https://kushank-travels.vercel.app',
   },
   {
     title: 'HomeBudget',
     tagline: 'Housewives Expense Tracker',
+    badge: 'Live Project',
     description:
-      'Household expense tracker with budgets and analytics, Google OAuth 2.0 sign-in, email OTP (Nodemailer), JWT-protected APIs, backend deployed on a self-configured AWS EC2 Ubuntu server.',
-    differentiator: 'Self-deployed on AWS EC2 with real auth — not a Firebase shortcut.',
-    tech: ['React.js', 'Node.js', 'Express', 'MongoDB', 'AWS EC2', 'Google OAuth', 'JWT', 'Nodemailer'],
+      'Mobile-first household expense tracker enabling users to record daily expenses, track monthly budgets, and view financial summaries and analytics across devices. Built with secure RESTful APIs featuring Google OAuth 2.0 sign-in, an email OTP flow (Nodemailer/Gmail SMTP), JWT-protected routes, and a backend deployed on a self-configured AWS EC2 Ubuntu server using PM2.',
+    differentiator: 'Self-deployed on AWS EC2 Ubuntu with PM2, Google OAuth 2.0, and Email OTP.',
+    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'AWS EC2 (PM2)', 'Google OAuth 2.0', 'JWT', 'Nodemailer'],
     liveUrl: 'https://home-exp.vercel.app',
   },
   {
     title: 'Real Estate Platform',
     tagline: 'Full Stack Property Marketplace',
+    badge: 'Live Project',
     description:
-      'List, browse, search and filter properties, image uploads, role-gated admin panel, buy and sell workflows. Built with the full MERN stack.',
-    differentiator: 'Complete buy/sell workflow with role-based admin — not just a listing page.',
+      'Full-stack real estate marketplace enabling users to list, browse, search, filter, and buy or sell properties with image uploads. Built with complete ownership of the UI, scalable RESTful APIs, MongoDB schemas for property, user, and transaction data, and a role-gated admin panel for managing listings, users, and platform content.',
+    differentiator: 'Complete buy/sell workflow, image uploads, and role-gated admin panel.',
     tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'REST APIs', 'JWT'],
     liveUrl: 'https://nitin-real-state.vercel.app',
   },
@@ -72,9 +85,16 @@ export default function Projects() {
             >
               <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-4">
                 <div>
-                  <h3 className="text-xl font-semibold text-text-primary group-hover:text-accent transition-colors">
-                    {project.title}
-                  </h3>
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <h3 className="text-xl font-semibold text-text-primary group-hover:text-accent transition-colors">
+                      {project.title}
+                    </h3>
+                    {project.badge && (
+                      <span className="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-accent/10 text-accent border border-accent/25">
+                        {project.badge}
+                      </span>
+                    )}
+                  </div>
                   <p className="text-sm text-accent/80 mt-1">
                     {project.tagline}
                   </p>

@@ -1,22 +1,35 @@
 import { motion } from 'framer-motion'
-import { Briefcase, Globe, Server } from 'lucide-react'
+import { Briefcase, Globe, Server, Languages, Trophy } from 'lucide-react'
 import SectionHeading from './SectionHeading'
 
 const highlights = [
   {
     icon: Briefcase,
     title: '1 Year MERN Experience',
-    desc: 'Professional course + 6-month production internship',
+    desc: 'Professional course + 6-month industry internship',
   },
   {
     icon: Globe,
     title: 'Client-Facing Projects',
-    desc: 'Delivered real business websites for paying clients',
+    desc: 'Independently shipped live websites for paying clients',
   },
   {
     icon: Server,
     title: 'Full Stack & Deployment',
-    desc: 'End-to-end: React frontend to AWS EC2 deployment',
+    desc: 'React.js frontend, Express/MongoDB APIs & AWS EC2',
+  },
+]
+
+const personalDetails = [
+  {
+    icon: Languages,
+    label: 'Languages',
+    value: 'Hindi (Native), English (Professional Working Proficiency)',
+  },
+  {
+    icon: Trophy,
+    label: 'Hobbies',
+    value: 'Playing Cricket, Watching Cricket Match Analysis',
   },
 ]
 
@@ -52,23 +65,42 @@ export default function About() {
             className="md:col-span-3 space-y-4"
           >
             <p className="text-text-secondary leading-relaxed">
-              I'm a <span className="text-text-primary font-medium">Full Stack Developer</span> with 
-              hands-on experience across the MERN stack — React.js and Tailwind on the frontend, 
-              Node.js and Express powering the APIs, and MongoDB handling the data layer.
+              I'm a <span className="text-text-primary font-medium">Full Stack Web Developer (MERN Stack)</span> with
+              1 year of hands-on experience — combining a comprehensive professional software development course
+              and a <span className="text-text-primary font-medium">6-month industry internship at WE RNS IT Solutions Pvt. Ltd.</span> —
+              alongside a track record of independently shipping production-ready web applications.
             </p>
             <p className="text-text-secondary leading-relaxed">
-              Over the past year, I've sharpened my skills through a comprehensive software 
-              development program and a <span className="text-text-primary font-medium">6-month 
-              internship at WE RNS IT Solutions</span>, where I contributed to production codebases, 
-              built modular full-stack features, and collaborated through proper Git workflows and 
-              code reviews.
+              I specialize in building responsive user interfaces with React.js and Tailwind CSS, designing
+              secure and scalable REST APIs using Node.js and Express.js, and managing database infrastructure
+              with MongoDB. I'm comfortable with Git/GitHub workflows, AWS cloud deployment (EC2 &amp; PM2),
+              and am currently building foundational knowledge of <span className="text-text-primary font-medium">TypeScript</span>.
             </p>
             <p className="text-text-secondary leading-relaxed">
-              What sets me apart is my ability to bridge business requirements with scalable 
-              technical architecture. I focus on writing clean, maintainable code and leveraging 
-              AI-assisted development workflows to ship faster without sacrificing quality — 
-              whether working remotely or on-site from Jaipur.
+              Enthusiastic about optimizing server-side performance, technical SEO, and leveraging
+              AI-assisted development workflows to deliver reliable, maintainable software — whether
+              working remotely or on-site from Jaipur.
             </p>
+
+            {/* Languages & Hobbies */}
+            <div className="pt-2 grid sm:grid-cols-2 gap-3">
+              {personalDetails.map((detail) => (
+                <div
+                  key={detail.label}
+                  className="rounded-lg border border-border bg-bg-card/60 px-4 py-3 flex items-start gap-3"
+                >
+                  <detail.icon size={16} className="text-accent mt-0.5 shrink-0" aria-hidden="true" />
+                  <div>
+                    <p className="text-xs font-semibold text-text-primary uppercase tracking-wider mb-0.5">
+                      {detail.label}
+                    </p>
+                    <p className="text-xs text-text-muted leading-relaxed">
+                      {detail.value}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </motion.div>
 
           {/* Highlights */}

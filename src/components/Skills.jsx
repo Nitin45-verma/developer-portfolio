@@ -10,18 +10,18 @@ const skillCategories = [
     ],
   },
   {
-    title: 'Backend & Database',
+    title: 'Backend & DB',
     skills: [
-      'Node.js', 'Express.js', 'MongoDB', 'NoSQL Databases', 'RESTful API Design',
+      'Node.js', 'Express.js', 'MongoDB', 'NoSQL Databases', 'RESTful API Design and Development',
       'JWT', 'Google OAuth 2.0', 'Nodemailer (Email OTP)',
     ],
   },
   {
-    title: 'Tools & Platforms',
+    title: 'Tools & Methodologies',
     skills: [
-      'Git / GitHub', 'AWS (EC2, PM2)', 'Responsive Web Design',
-      'Problem Solving', 'Prompt Engineering', 'AI-Assisted Development',
-      'Vercel & Render',
+      'Version Control (Git/GitHub)', 'AWS (EC2, PM2)', 'Responsive Web Design',
+      'Problem Solving and Debugging', 'Prompt Engineering', 'AI-Assisted Development',
+      'Vercel & Render Deployment',
     ],
   },
 ]

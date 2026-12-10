@@ -6,12 +6,13 @@ const experiences = [
   {
     company: 'WE RNS IT Solutions Pvt. Ltd.',
     role: 'MERN Stack Developer Intern',
-    location: 'Jaipur, India',
+    location: 'Jaipur, Rajasthan',
     period: '6 Months',
+    technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'REST APIs', 'Git'],
     bullets: [
-      'Assisted in design, development and maintenance of full-stack web modules using React.js, Tailwind CSS and Express.js.',
-      'Developed and integrated RESTful APIs in Node.js/Express with MongoDB, data validation and query handling.',
-      'Participated in code reviews, Git branching, component debugging and unit-level testing.',
+      'Assisted in the design, development, and maintenance of full-stack web modules using React.js components, Tailwind CSS styling, and Express.js backend logic, collaborating with senior developers to understand requirements.',
+      'Developed and integrated RESTful APIs in Node.js/Express for data exchange between front-end and back-end systems, with MongoDB integration and proper data validation and query handling.',
+      'Participated in code reviews, Git version control branching, component debugging, and unit-level testing, while writing clean, maintainable code following best practices and coding standards.',
     ],
   },
 ]
@@ -77,6 +78,20 @@ export default function Experience() {
                     </motion.li>
                   ))}
                 </ul>
+
+                {/* Technologies */}
+                {exp.technologies && (
+                  <div className="flex flex-wrap gap-2 mt-5 pt-4 border-t border-border">
+                    {exp.technologies.map((tech) => (
+                      <span
+                        key={tech}
+                        className="px-2.5 py-1 rounded-md bg-bg-primary text-text-muted text-xs border border-border"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             </motion.div>
           ))}
